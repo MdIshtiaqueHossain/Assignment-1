@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\bin\Debug\net10.0\firstconsoleapp.exe
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\bin\Debug\net10.0\firstconsoleapp.deps.json
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\bin\Debug\net10.0\firstconsoleapp.runtimeconfig.json
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\bin\Debug\net10.0\firstconsoleapp.dll
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\bin\Debug\net10.0\firstconsoleapp.pdb
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.AssemblyInfo.cs
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.dll
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\refint\firstconsoleapp.dll
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.pdb
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\firstconsoleapp.genruntimeconfig.cache
+C:\Users\User\Desktop\DOTNET-LEARNING\firstconsoleapp\obj\Debug\net10.0\ref\firstconsoleapp.dll
